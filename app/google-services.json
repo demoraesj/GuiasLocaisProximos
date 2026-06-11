@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "242738134016",
+    "project_id": "guialocaisproximos",
+    "storage_bucket": "guialocaisproximos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242738134016:android:dd32235681909096acece5",
+        "android_client_info": {
+          "package_name": "com.example.guialocaisproximos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfmkBSflTHYuYU_IuIqFH73h-injdwv9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
